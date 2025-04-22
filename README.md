@@ -1,0 +1,7 @@
+- 👋 Hi, I’m @groovaloo  
+- 👀 I’m interested in building decentralized futures, analog storytelling, and AI agents with a purpose.  
+- 🌱 I’m currently developing BuildCoin — a blockchain-based system to fund and protect real communities — and ReLex, an AI legal assistant built to fight structural injustice.  
+- 💞️ I’m looking to collaborate on tools, stories, and movements that break systems and build new ones.  
+- 📫 How to reach me: groovaloo@protonmail.com  
+- 😄 Pronouns: he/him  
+- ⚡ Fun fact: I started with music and ended up writing AI that takes governments to court.  
