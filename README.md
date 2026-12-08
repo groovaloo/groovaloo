@@ -13,6 +13,7 @@ Based in Portugal · open to remote work · [LinkedIn](https://www.linkedin.com/
 | [balcao-mcp](https://github.com/groovaloo/balcao-mcp) | AI assistant with guardrails enforced in code, an MCP server and an evaluation of five models |
 | [carreira-rag](https://github.com/groovaloo/carreira-rag) | Local RAG with source citations, retrieval evaluation and a LangGraph agent |
 | [carreira-rag-mcp](https://github.com/groovaloo/carreira-rag-mcp) | MCP server and CLI in TypeScript, published on npm |
+| [trataki-mcp](https://github.com/groovaloo/trataki-mcp) | MCP server for Portuguese public-service websites: read-only, the person always logs in, encrypted sessions |
 | [mecano-ia](https://github.com/groovaloo/mecano-ia) | Virtual receptionist for car workshops on Telegram, with MCP and n8n |
 | [blackbridge](https://github.com/groovaloo/blackbridge) | AI control of DaVinci Resolve Free through MCP, built on open-source bridges, with video and audio tools |
 | [reaper-agent](https://github.com/groovaloo/reaper-agent) | AI agent that operates the REAPER audio workstation live through MCP, with my extensions to an open-source server |
