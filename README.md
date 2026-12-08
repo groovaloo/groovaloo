@@ -1,7 +1,19 @@
-- 👋 Hi, I’m @groovaloo  
-- 👀 I’m interested in building decentralized futures, analog storytelling, and AI agents with a purpose.  
-- 🌱 I’m currently developing BuildCoin — a blockchain-based system to fund and protect real communities — and ReLex, an AI legal assistant built to fight structural injustice.  
-- 💞️ I’m looking to collaborate on tools, stories, and movements that break systems and build new ones.  
-- 📫 How to reach me: groovaloo@protonmail.com  
-- 😄 Pronouns: he/him  
-- ⚡ Fun fact: I started with music and ended up writing AI that takes governments to court.  
+# Hi, I'm Nuno Cunha
+
+I build AI agents that work with real tools: MCP servers, retrieval over documents (RAG) and automation, in Python and TypeScript, with tests and a person approving anything sensitive.
+
+Before this I led planning and quality control at Portugal's national mint, directed a hotel and ran my own computer shops. That is where I learned to check that things actually work.
+
+Based in Portugal · open to remote work · [LinkedIn](https://www.linkedin.com/in/nunosimoesdacunha)
+
+## Public projects
+
+| Project | What it is |
+|---|---|
+| [balcao-mcp](https://github.com/groovaloo/balcao-mcp) | AI assistant with guardrails enforced in code, an MCP server and an evaluation of five models |
+| [carreira-rag](https://github.com/groovaloo/carreira-rag) | Local RAG with source citations, retrieval evaluation and a LangGraph agent |
+| [carreira-rag-mcp](https://github.com/groovaloo/carreira-rag-mcp) | MCP server and CLI in TypeScript, published on npm |
+| [mecano-ia](https://github.com/groovaloo/mecano-ia) | Virtual receptionist for car workshops on Telegram, with MCP and n8n |
+| [MMECO](https://github.com/groovaloo/MMECO) | Prototype blockchain in Substrate (Rust) with reputation, projects and governance |
+
+Other projects (a personal assistant, live control of DaVinci Resolve and REAPER by AI agents) are private and can be shown on request.
