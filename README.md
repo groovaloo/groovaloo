@@ -14,6 +14,7 @@ Based in Portugal · open to remote work · [LinkedIn](https://www.linkedin.com/
 | [carreira-rag](https://github.com/groovaloo/carreira-rag) | Local RAG with source citations, retrieval evaluation and a LangGraph agent |
 | [carreira-rag-mcp](https://github.com/groovaloo/carreira-rag-mcp) | MCP server and CLI in TypeScript, published on npm |
 | [mecano-ia](https://github.com/groovaloo/mecano-ia) | Virtual receptionist for car workshops on Telegram, with MCP and n8n |
+| [blackbridge](https://github.com/groovaloo/blackbridge) | AI control of DaVinci Resolve Free through MCP, built on open-source bridges, with video and audio tools |
 | [MMECO](https://github.com/groovaloo/MMECO) | Prototype blockchain in Substrate (Rust) with reputation, projects and governance |
 
-Other projects (a personal assistant, live control of DaVinci Resolve and REAPER by AI agents) are private and can be shown on request.
+Other projects (a personal assistant, live control of REAPER by an AI agent) are private and can be shown on request.
