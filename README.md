@@ -11,6 +11,7 @@ Based in Portugal · open to remote work · [LinkedIn](https://www.linkedin.com/
 | Project | What it is |
 |---|---|
 | [balcao-mcp](https://github.com/groovaloo/balcao-mcp) | AI assistant with guardrails enforced in code, an MCP server and an evaluation of five models |
+| [faturas-ia](https://github.com/groovaloo/faturas-ia) | Portuguese invoices: AI extracts the data, code checks tax numbers, VAT and totals, a person approves before saving; measured on 30 test invoices |
 | [carreira-rag](https://github.com/groovaloo/carreira-rag) | Local RAG with source citations, retrieval evaluation and a LangGraph agent |
 | [carreira-rag-mcp](https://github.com/groovaloo/carreira-rag-mcp) | MCP server and CLI in TypeScript, published on npm |
 | [trataki-mcp](https://github.com/groovaloo/trataki-mcp) | MCP server for Portuguese public-service websites: mostly read-only, the person always logs in, encrypted sessions |
